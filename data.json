@@ -157,6 +157,37 @@
         ] },
         { "home": "white", "away": "blue", "goals": [] }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "cards": [
+        { "player": "Michael", "team": "white", "type": "yellow", "note": "第2场蓝白，与小谢冲突" },
+        { "player": "小谢", "team": "blue", "type": "yellow", "note": "第2场蓝白，与Michael冲突" }
+      ],
+      "matches": [
+        { "home": "blue", "away": "red", "goals": [
+          { "team": "blue", "scorer": "大连毛伟杰", "assist": "" },
+          { "team": "blue", "scorer": "淘哥", "assist": "" },
+          { "team": "blue", "scorer": "小谢", "assist": "" }
+        ] },
+        { "home": "blue", "away": "white", "goals": [
+          { "team": "blue", "scorer": "老王", "assist": "" }
+        ] },
+        { "home": "white", "away": "red", "goals": [
+          { "team": "white", "scorer": "刘哥", "assist": "" },
+          { "team": "white", "scorer": "王林", "assist": "" },
+          { "team": "white", "scorer": "ian", "assist": "" }
+        ] },
+        { "home": "white", "away": "blue", "goals": [] },
+        { "home": "red", "away": "blue", "goals": [
+          { "team": "blue", "scorer": "欧文", "assist": "大连毛伟杰" },
+          { "team": "blue", "scorer": "淘哥", "assist": "大连毛伟杰" }
+        ] },
+        { "home": "red", "away": "white", "goals": [
+          { "team": "red", "scorer": "凯文", "assist": "" },
+          { "team": "white", "scorer": "Yale王", "assist": "" }
+        ] }
+      ]
     }
   ],
   "transfers": [
