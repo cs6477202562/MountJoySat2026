@@ -5,9 +5,9 @@
     { "id": "red", "name": "高级双语队", "label": "红", "color": "#d64545" }
   ],
   "players": {
-    "blue": ["老王", "大连毛伟杰", "小谢", "小宫", "淘哥", "Jackie乔", "欧文"],
-    "white": ["老师", "hchen", "Yale王", "mango", "Pai", "峰哥", "Gary蔡"],
-    "red": ["技术菜", "俊杰CEO", "Garcia", "Ryan", "smart毛", "显哥", "王林"]
+    "blue": ["老王", "Derek", "小谢", "小宫", "淘哥", "Jackie乔", "欧文"],
+    "white": ["罗马尼亚斯坦丘", "hchen", "Yale王", "mango", "Pai", "Michael", "俊杰CEO"],
+    "red": ["显哥", "Gary蔡", "Garcia", "Ryan", "smart毛", "王林", "技术菜"]
   },
   "weeks": [
     {
@@ -19,15 +19,15 @@
         ] },
         { "home": "blue", "away": "red", "goals": [
           { "team": "blue", "scorer": "淘哥", "assist": "小谢" },
-          { "team": "blue", "scorer": "大连毛伟杰", "assist": "老王" },
-          { "team": "blue", "scorer": "大连毛伟杰", "assist": "淘哥" }
+          { "team": "blue", "scorer": "罗马尼亚斯坦丘", "assist": "老王" },
+          { "team": "blue", "scorer": "罗马尼亚斯坦丘", "assist": "淘哥" }
         ] },
         { "home": "white", "away": "red", "goals": [
           { "team": "white", "scorer": "峰哥", "assist": "" }
         ] },
         { "home": "white", "away": "blue", "goals": [
           { "team": "blue", "scorer": "Jackie乔", "assist": "老王" },
-          { "team": "blue", "scorer": "大连毛伟杰", "assist": "" }
+          { "team": "blue", "scorer": "罗马尼亚斯坦丘", "assist": "" }
         ] },
         { "home": "red", "away": "blue", "goals": [] }
       ]
@@ -102,7 +102,7 @@
         { "home": "red", "away": "blue", "goals": [
           { "team": "blue", "scorer": "小谢", "assist": "" },
           { "team": "blue", "scorer": "老王", "assist": "" },
-          { "team": "blue", "scorer": "大连毛伟杰", "assist": "老王" }
+          { "team": "blue", "scorer": "罗马尼亚斯坦丘", "assist": "老王" }
         ] },
         { "home": "red", "away": "white", "goals": [] },
         { "home": "blue", "away": "white", "goals": [
@@ -166,7 +166,7 @@
       ],
       "matches": [
         { "home": "blue", "away": "red", "goals": [
-          { "team": "blue", "scorer": "大连毛伟杰", "assist": "" },
+          { "team": "blue", "scorer": "罗马尼亚斯坦丘", "assist": "" },
           { "team": "blue", "scorer": "淘哥", "assist": "" },
           { "team": "blue", "scorer": "小谢", "assist": "" }
         ] },
@@ -180,12 +180,40 @@
         ] },
         { "home": "white", "away": "blue", "goals": [] },
         { "home": "red", "away": "blue", "goals": [
-          { "team": "blue", "scorer": "欧文", "assist": "大连毛伟杰" },
+          { "team": "blue", "scorer": "欧文", "assist": "罗马尼亚斯坦丘" },
           { "team": "blue", "scorer": "淘哥", "assist": "" }
         ] },
         { "home": "red", "away": "white", "goals": [
           { "team": "red", "scorer": "凯文", "assist": "" },
           { "team": "white", "scorer": "Yale王", "assist": "" }
+        ] }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "updates": [
+        { "tag": "白队", "text": "白队主教练老师因膝盖受伤，无法参加余下比赛，为更好地备战夏天，将休养数月。休养期间，老师会不定期担任裁判并提供设备服务，在此先行感谢老师的牺牲，请大家献上祝福。" },
+        { "tag": "白队", "text": "俊杰CEO休假归来，强势回归白队。" }
+      ],
+      "matches": [
+        { "home": "red", "away": "blue", "goals": [
+          { "team": "blue", "scorer": "小谢", "assist": "" }
+        ] },
+        { "home": "white", "away": "blue", "goals": [
+          { "team": "white", "scorer": "Aiden", "assist": "小刘" },
+          { "team": "blue", "scorer": "小谢", "assist": "欧文" }
+        ] },
+        { "home": "red", "away": "white", "goals": [
+          { "team": "red", "scorer": "smart毛", "assist": "" }
+        ] },
+        { "home": "red", "away": "blue", "goals": [] },
+        { "home": "blue", "away": "white", "goals": [
+          { "team": "blue", "scorer": "淘哥", "assist": "" },
+          { "team": "blue", "scorer": "淘哥", "assist": "" }
+        ] },
+        { "home": "red", "away": "white", "goals": [
+          { "team": "red", "scorer": "ian", "assist": "杨骏" },
+          { "team": "red", "scorer": "smart毛", "assist": "" }
         ] }
       ]
     }
@@ -216,6 +244,12 @@
     { "date": "2026-11-15",
       "items": [
         { "tag": "⇄ 白", "text": "Michael 顶替峰哥，永久加入白队。" }
+      ] },
+    { "date": "2026-12-06",
+      "items": [
+        { "tag": "蓝 ⇄ 白", "text": "大连毛伟杰改名罗马尼亚斯坦丘，转会白队并出任白队队长。" },
+        { "tag": "⇄ 蓝", "text": "蓝队空缺由 Derek 补上，加入蓝队。" },
+        { "tag": "名单", "text": "最新人员名单——大连土话队（蓝）：队长老王；队员 Derek、小谢、小宫、淘哥、Jackie乔、欧文。标准普通话队（白/黄）：队长罗马尼亚斯坦丘；队员 hchen、Yale王、mango、Pai、Michael、CEO。高级双语队（红）（闽粤江浙沪）：队长显哥；队员 Gary、Garcia、Ryan、smart毛、王林（伤缺俩月）、技术菜。" }
       ] }
   ]
 }
