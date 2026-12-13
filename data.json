@@ -76,7 +76,7 @@
           { "team": "blue", "scorer": "杨骏", "assist": "" }
         ] },
         { "home": "white", "away": "red", "goals": [
-          { "team": "white", "scorer": "ian", "assist": "" }
+          { "team": "white", "scorer": "Ian", "assist": "" }
         ] },
         { "home": "blue", "away": "white", "goals": [] }
       ]
@@ -176,7 +176,7 @@
         { "home": "white", "away": "red", "goals": [
           { "team": "white", "scorer": "小刘", "assist": "" },
           { "team": "white", "scorer": "Yale王", "assist": "" },
-          { "team": "white", "scorer": "ian", "assist": "" }
+          { "team": "white", "scorer": "Ian", "assist": "" }
         ] },
         { "home": "white", "away": "blue", "goals": [] },
         { "home": "red", "away": "blue", "goals": [
@@ -212,7 +212,7 @@
           { "team": "blue", "scorer": "淘哥", "assist": "" }
         ] },
         { "home": "red", "away": "white", "goals": [
-          { "team": "red", "scorer": "ian", "assist": "杨骏" },
+          { "team": "red", "scorer": "Ian", "assist": "杨骏" },
           { "team": "red", "scorer": "smart毛", "assist": "" }
         ] }
       ]
@@ -238,7 +238,7 @@
           { "team": "white", "scorer": "Ian", "assist": "" }
         ] },
         { "home": "white", "away": "blue", "goals": [
-          { "team": "blue", "scorer": "小宫", "assist": "" }
+          { "team": "blue", "scorer": "小宫", "assist": "老王" }
         ] }
       ]
     }
