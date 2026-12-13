@@ -216,6 +216,33 @@
           { "team": "red", "scorer": "smart毛", "assist": "" }
         ] }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "matches": [
+        { "home": "red", "away": "blue", "goals": [] },
+        { "home": "red", "away": "white", "goals": [
+          { "team": "white", "scorer": "淘哥", "assist": "Ian" },
+          { "team": "white", "scorer": "Michael", "assist": "Jasper" },
+          { "team": "red", "scorer": "Pai", "og": true },
+          { "team": "white", "scorer": "Ian", "assist": "淘哥" },
+          { "team": "red", "scorer": "smart毛", "assist": "Ryan" }
+        ] },
+        { "home": "white", "away": "blue", "goals": [
+          { "team": "white", "scorer": "Ian", "assist": "" }
+        ] },
+        { "home": "red", "away": "blue", "goals": [
+          { "team": "red", "scorer": "Ian", "assist": "" }
+        ] },
+        { "home": "red", "away": "white", "goals": [
+          { "team": "white", "scorer": "Jasper", "assist": "Michael" },
+          { "team": "red", "scorer": "smart毛", "assist": "" },
+          { "team": "white", "scorer": "Ian", "assist": "" }
+        ] },
+        { "home": "white", "away": "blue", "goals": [
+          { "team": "blue", "scorer": "小宫", "assist": "" }
+        ] }
+      ]
     }
   ],
   "transfers": [
