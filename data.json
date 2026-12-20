@@ -241,6 +241,30 @@
           { "team": "blue", "scorer": "小宫", "assist": "老王" }
         ] }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "cards": [
+        { "player": "技术菜", "team": "blue", "type": "yellow", "note": "第4场红蓝（租借蓝队）" },
+        { "player": "Gary蔡", "team": "red", "type": "yellow", "note": "第5场红白" }
+      ],
+      "matches": [
+        { "home": "red", "away": "blue", "goals": [] },
+        { "home": "red", "away": "white", "goals": [] },
+        { "home": "blue", "away": "white", "goals": [
+          { "team": "white", "scorer": "Michael", "assist": "Pai" },
+          { "team": "blue", "scorer": "大哥", "assist": "小宫" }
+        ] },
+        { "home": "red", "away": "blue", "goals": [
+          { "team": "red", "scorer": "Jasper", "assist": "显哥" },
+          { "team": "blue", "scorer": "大哥", "assist": "老王" }
+        ] },
+        { "home": "red", "away": "white", "goals": [] },
+        { "home": "blue", "away": "white", "goals": [
+          { "team": "white", "scorer": "Michael", "assist": "" },
+          { "team": "blue", "scorer": "淘哥", "assist": "小宫" }
+        ] }
+      ]
     }
   ],
   "transfers": [
