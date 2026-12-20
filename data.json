@@ -244,6 +244,9 @@
     },
     {
       "date": "2026-12-19",
+      "updates": [
+        { "tag": "联赛", "text": "联赛进入冬歇期，12月26日、1月2日休赛两周，2027年1月9日恢复比赛。" }
+      ],
       "cards": [
         { "player": "技术菜", "team": "blue", "type": "yellow", "note": "第4场红蓝（租借蓝队）" },
         { "player": "Gary蔡", "team": "red", "type": "yellow", "note": "第5场红白" }
